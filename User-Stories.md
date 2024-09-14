@@ -5,5 +5,5 @@
 * User wants to search for places and notes
 * User wants to sort places based the proximity with their location
 * When arriving at a place, user wants to be reminded of their notes about this place
-* User wants to add fotos onto the notes
+* User wants to add photos onto the notes
 * User wants to share selected notes via messaging apps
